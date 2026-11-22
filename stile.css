@@ -213,7 +213,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 .cantiere-foto img{width:100%;aspect-ratio:4/5;object-fit:cover}
 .cantiere-testo{display:flex;flex-direction:column;justify-content:center}
 .nove{display:flex;align-items:center;gap:clamp(16px,2vw,28px)}
-.nove b{flex:none;font:400 clamp(4.6rem,7.6vw,7rem)/.82 var(--titolo);letter-spacing:-.01em;color:var(--giallo);font-variant-numeric:tabular-nums}
 .nove h2{font-size:clamp(1.9rem,3.2vw,3rem);line-height:1.04}
 .paesi{margin:1.1rem 0 0;color:var(--grigio);font-size:1rem;line-height:1.7}
 .paesi span+span::before{content:" · "}
